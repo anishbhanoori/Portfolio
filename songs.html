@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MyMusic – Songs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="music-notes">
+  <span>🎵</span>
+  <span>🎶</span>
+  <span>🎵</span>
+  <span>🎶</span>
+  <span>🎵</span>
+  <span>🎶</span>
+</div>
+<style>
+    /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #e60f0f7a;   /* light peach */
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #f1ffe4;   /* light pink */
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #fecdd3;
+}
+
+header h1 {
+    color: #9d174d;              /* soft maroon */
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+nav a {
+    text-decoration: none;
+    margin: 0 12px;
+    color: #be185d;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #831843;
+    border-bottom: 2px solid #831843;
+}
+
+/* Content boxes */
+.box {
+    background-color: #d214ef;
+    width: 70%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+.box h2 {
+    text-align: center;
+    color: #7c2d12;
+    margin-bottom: 15px;
+}
+
+/* Song list */
+ul {
+    list-style-type: square;
+    padding-left: 40px;
+    color: #444;
+}
+
+ul li {
+    margin: 8px 0;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #fde68a;   /* light yellow */
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    background-color: #fff7ed;
+    padding: 10px;
+    border-bottom: 1px solid #fcd34d;
+}
+
+/* Video section */
+iframe {
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    border: 2px solid #fbcfe8;
+}
+
+/* Footer */
+footer {
+    background-color: #fee2e2;   /* very light red */
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    color: #7f1d1d;
+}
+</style>
+<header>
+
+    <h1>MyMusic</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="songs.html">Songs</a>
+        <a href="playlist.html">Playlist</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="box">
+    <h2>Popular Songs</h2>
+    <ul>
+        <li>Blinding Lights – The Weeknd</li>
+        <li>Golla kittu – Clemet</li>
+        <li>Levitating – Dua Lipa</li>
+        <li>Stay – Justin Bieber</li>
+    </ul>
+</section>
+
+<section class="box">
+    <h2>Popular Songs</h2>
+
+    <p><b>Blinding Lights – The Weeknd</b></p>
+    <audio controls>
+        <source src="Blinding Lights (PenduJatt.Com.Se).mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <p><b>Golla kittu – Clemet</b></p>
+    <audio controls>
+        <source src="Marredpally-Golla-Kittu-Anna-Song-Writer-Singer-Composer-CLEMENT-.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <p><b>Levitating – Dua Lipa</b></p>
+    <audio controls>
+        <source src="Dua Lipa - Levitating (Lyrics).mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <p><b>Stay – Justin Bieber</b></p>
+    <audio controls>
+        <source src="The Kid LAROI, Justin Bieber - Stay (Lyrics).mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+</section>
+
+<footer>
+    <p>© 2025 MyMusic</p>
+</footer>
+
+</body>
+</html>

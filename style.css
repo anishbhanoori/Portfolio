@@ -1,0 +1,129 @@
+
+    /* Reset default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #2474f5;   /* very light blue */
+    color: #333;
+}
+body{
+  background-color: rgba(119, 142, 36, 0.715);
+  color: black;
+  font-family: Arial;
+  text-align: center;
+  padding: 50px;
+}
+
+.dark{
+  background-color: black;
+  color: white;
+}
+
+/* Header styling */
+header {
+    background-color: #dbeafe;   /* light sky blue */
+    text-align: center;
+    padding: 25px;
+    border-bottom: 2px solid #bfdbfe;
+}
+
+header h1 {
+    color: #1e3a8a;              /* soft dark blue */
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #475569;
+    margin-bottom: 15px;
+}
+
+/* Navigation menu */
+nav a {
+    text-decoration: none;
+    margin: 0 12px;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+/* Main content box */
+.box {
+    background-color: #ffffff;
+    width: 60%;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Section heading */
+.box h2 
+{
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+.box p 
+{
+    color: #475569;
+    margin-bottom: 20px;
+}
+
+/* Image styling */
+.box img 
+{
+    border-radius: 10px;
+    border: 2px solid #e5e7eb;
+}
+
+/* Footer */
+footer 
+{
+    background-color: #e0f2fe;   /* very light blue */
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+    color: #334155;
+}
+.music-notes span {
+    position: fixed;
+    bottom: -50px;
+    font-size: 30px;
+    animation: floatNotes 10s linear infinite;
+    opacity: 0.7;
+}
+
+/* different positions */
+.music-notes span:nth-child(1){ left:10%; animation-delay:0s; }
+.music-notes span:nth-child(2){ left:25%; animation-delay:2s; }
+.music-notes span:nth-child(3){ left:40%; animation-delay:4s; }
+.music-notes span:nth-child(4){ left:55%; animation-delay:1s; }
+.music-notes span:nth-child(5){ left:70%; animation-delay:3s; }
+.music-notes span:nth-child(6){ left:85%; animation-delay:5s; }
+
+/* animation */
+@keyframes floatNotes {
+    0%{
+        transform: translateY(0);
+        opacity:0;
+    }
+    50%{
+        opacity:1;
+    }
+    100%{
+        transform: translateY(-100vh);
+        opacity:0;
+    }
+}
